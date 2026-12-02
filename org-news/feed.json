@@ -4,22 +4,6 @@
   "channelId": "1519103863758520471",
   "items": [
     {
-      "id": "discord-1565164893538226229",
-      "title": "🗃️ /**inventory: window shopping**",
-      "body": "See everything that's in stock right now. Only you can see the list, so browse all you want without spamming the channel. It's a great way to check what's there before you /request.\n❓ /**help: when in doubt**\nLists every command you're able to use, with a quick line on what each one does. If you forget everything else on this page, remember this one.\n📊 **Reports: what's going on in the vault**\nDaily report: every morning at 8am Pacific. It covers what came in, what went out, and the new totals. It only posts when the inventory actually changed, so a quiet day means no post. 😴\nWeekly roundup: every Monday at 8am Pacific. It highlights all the changes across the week, plus a few fun stats like",
-      "publishedAt": "2026-10-29T00:46:29.977000Z",
-      "discordUrl": "https://discord.com/channels/1518410019249459236/1519103863758520471/1565164893538226229"
-    },
-    {
-      "id": "discord-1565164979093643355",
-      "title": "SDAS artwork",
-      "body": "Artwork shared in #org-news.",
-      "publishedAt": "2026-10-29T00:46:50.375000Z",
-      "discordUrl": "https://discord.com/channels/1518410019249459236/1519103863758520471/1565164979093643355",
-      "imageUrl": "https://bobbybull2.github.io/SDAS-SC-Calendar/org-news/images/1565164979093643355.webp",
-      "imageAlt": "Artwork shared with this SDAS announcement"
-    },
-    {
       "id": "discord-1565165014011084921",
       "title": "everyone",
       "body": "everyone",
@@ -83,6 +67,24 @@
       "publishedAt": "2026-11-26T20:01:27.352000Z",
       "discordUrl": "https://discord.com/channels/1518410019249459236/1519103863758520471/1575602408032313347",
       "imageUrl": "https://bobbybull2.github.io/SDAS-SC-Calendar/org-news/images/1575602408032313347.webp",
+      "imageAlt": "Artwork shared with this SDAS announcement"
+    },
+    {
+      "id": "discord-1577717354870079539",
+      "title": "__**Discord Update**__",
+      "body": "Today, we will be restructuring portions of the SDAS Discord to improve its organization and overall functionality.\nDuring this process, expect some temporary disruptions, including channels disappearing, being relocated, or becoming temporarily inaccessible.\nDon't be alarmed if things start moving around.\nWe appreciate your patience and will provide an update once the restructuring is complete.\nSome Dudes and a Spaceship\n*Star Citizen, better with company.*\neveryone",
+      "publishedAt": "2026-12-02T16:05:29.972000Z",
+      "discordUrl": "https://discord.com/channels/1518410019249459236/1519103863758520471/1577717354870079539",
+      "imageUrl": "https://bobbybull2.github.io/SDAS-SC-Calendar/org-news/images/1577717354870079539.webp",
+      "imageAlt": "Artwork shared with this SDAS announcement"
+    },
+    {
+      "id": "discord-1577762901916254278",
+      "title": "**__Discord Update__**",
+      "body": "The maintenance crew has finished restructuring the SDAS Discord! There may still be a few overlooked details, permission issues, or minor inconveniences that will be addressed as they are identified. If you notice something that doesn't seem right, please bring it to our attention.\n** What's Changed?**\n🔹 **RSI Account Verification**\nMoving forward, anyone joining the Discord will be required to verify their RSI account with us. All current members of the discord have been grandfathered in.\n🔹 **Rank-Locked Channels**\nCertain portions of the Discord are now restricted based on organizational rank to improve Org security and protect our members.\n🔹 **Public and Org-Only Channels**\nWe still enco",
+      "publishedAt": "2026-12-02T19:06:29.234000Z",
+      "discordUrl": "https://discord.com/channels/1518410019249459236/1519103863758520471/1577762901916254278",
+      "imageUrl": "https://bobbybull2.github.io/SDAS-SC-Calendar/org-news/images/1577762901916254278.webp",
       "imageAlt": "Artwork shared with this SDAS announcement"
     }
   ]

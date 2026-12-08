@@ -189,14 +189,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pipeline-luminalia@sdas-star-citizen
 DTSTAMP:20261005T180000Z
-DTSTART;VALUE=DATE:20260102
-DTEND;VALUE=DATE:20260103
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
 SUMMARY:[CIG] Luminalia
 DESCRIPTION:CIG/PIPELINE dated announcement\\nSource: https://robertsspac
- eindustries.com/en/comm-link/transmission/21470-Twitch-Drops-Luminalia-2
- 956
-URL:https://robertsspaceindustries.com/en/comm-link/transmission/21470-Tw
- itch-Drops-Luminalia-2956
+ eindustries.com/en/comm-link/transmission/21481-This-Week-In-Star-Citize
+ n
+URL:https://robertsspaceindustries.com/en/comm-link/transmission/21481-Th
+ is-Week-In-Star-Citizen
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

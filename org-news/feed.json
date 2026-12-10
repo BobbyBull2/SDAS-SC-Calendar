@@ -4,13 +4,6 @@
   "channelId": "1519103863758520471",
   "items": [
     {
-      "id": "discord-1565165014011084921",
-      "title": "everyone",
-      "body": "everyone",
-      "publishedAt": "2026-10-29T00:46:58.700000Z",
-      "discordUrl": "https://discord.com/channels/1518410019249459236/1519103863758520471/1565165014011084921"
-    },
-    {
       "id": "discord-1565772611718357234",
       "title": "__**Org News**__",
       "body": "#channel\n# 🥊 **Fight Night: How It Works**\nFight Night just got a serious upgrade. The bot now tracks every aUEC that moves through the night: buy-ins, bets, winnings, all of it. No more scribbled notes and \"wait, who owed who?\" At the end, you get one payout for everything you won.\n** Want to fight?**\nClick **Join** on the fight card, then pay your buy-in to the Treasurer. You have to sign up through the bot, even if you're standing right next to the Treasurer with cash in hand. If it's not in the bot, it doesn't count.\nOnce the Treasurer confirms your payment, your ⏳ turns into a ✅ and you're in.\n** Want to bet?**\nThis is where it gets fun. Anyone in the server can get in on the action, an",
@@ -85,6 +78,15 @@
       "publishedAt": "2026-12-02T19:06:29.234000Z",
       "discordUrl": "https://discord.com/channels/1518410019249459236/1519103863758520471/1577762901916254278",
       "imageUrl": "https://bobbybull2.github.io/SDAS-SC-Calendar/org-news/images/1577762901916254278.webp",
+      "imageAlt": "Artwork shared with this SDAS announcement"
+    },
+    {
+      "id": "discord-1580363013318381748",
+      "title": "⚠️ **INTERCEPTED TRANSMISSION** ⚠️",
+      "body": "TO: SDAS & THE TUGONAUTS\nFROM: UNKNOWN\nPRIORITY: CRITICAL\nSTATUS: COMMUNICATION NETWORK COMPROMISED\nBy now, you’ve probably noticed that your leaders are missing.\nIf you’re reading this, you’ve also realized that your Discord has been compromised. Your communication network has been breached, and we have taken control of your transmission systems. The message currently being displayed throughout your headquarters is no accident.\nFox and Shoe are in our custody. Both are alive, although their continued survival depends entirely on your cooperation.\nWe demand ~~20,000,000 aUEC~~ (Raised to 4,000,000,000 aUEC thanks to Vost) in exchange for their release. You have until Saturday to comply. Paym",
+      "publishedAt": "2026-12-09T23:18:24.100000Z",
+      "discordUrl": "https://discord.com/channels/1518410019249459236/1519103863758520471/1580363013318381748",
+      "imageUrl": "https://bobbybull2.github.io/SDAS-SC-Calendar/org-news/images/1580363013318381748.webp",
       "imageAlt": "Artwork shared with this SDAS announcement"
     }
   ]

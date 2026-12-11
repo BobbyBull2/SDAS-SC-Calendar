@@ -189,14 +189,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pipeline-luminalia@sdas-star-citizen
 DTSTAMP:20261005T180000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
 SUMMARY:[CIG] Luminalia
 DESCRIPTION:CIG/PIPELINE dated announcement\\nSource: https://robertsspac
- eindustries.com/en/comm-link/transmission/21481-This-Week-In-Star-Citize
- n
-URL:https://robertsspaceindustries.com/en/comm-link/transmission/21481-Th
- is-Week-In-Star-Citizen
+ eindustries.com/spectrum/community/SC/forum/3/thread/luminalia-2956-spir
+ it-of-tsikti-efanga-screenshot-
+URL:https://robertsspaceindustries.com/spectrum/community/SC/forum/3/thre
+ ad/luminalia-2956-spirit-of-tsikti-efanga-screenshot-
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2499,6 +2499,32 @@ DESCRIPTION:SDAS Discord Scheduled Event\n\nTSG TUESDAY — TACTICAL STRIKE
  ry. Survival is optional. 🍻\n\nView event in Discord: https://discord.co
  m/events/1518410019249459236/1567200347921973339
 URL:https://discord.com/events/1518410019249459236/1567200347921973339
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:discord-1580618789568119045@sdas-star-citizen
+DTSTAMP:20261005T180000Z
+DTSTART:20261213T013000Z
+DTEND:20261213T053000Z
+SUMMARY:[SDAS] JOINT RESCUE OPERATION
+DESCRIPTION:SDAS Discord Scheduled Event\n\nJOINT RESCUE OPERATION\n\nSom
+ e Dudes and a Spaceship × The Tugonauts\n\nSituation\n\nFox\, leader of 
+ Some Dudes and a Spaceship (SDAS)\, and Shoe\, leader of the Tugonauts\,
+  have been taken hostage by an unidentified hostile force. Intelligence 
+ indicates that both leaders are being held captive within a facility at 
+ an undisclosed location.\n\nMission Statement\n\nSDAS and the Tugonauts 
+ will join forces in a coordinated rescue operation to locate\, secure\, 
+ and extract both organization leaders. Utilizing GPS locator data\, alli
+ ed forces must identify the location of the hostages while engaging host
+ ile forces both in the air and on the ground.\n\nBoth organizations will
+  work together to establish air superiority\, deploy ground forces\, eli
+ minate hostile resistance\, and secure the facility. Once Fox and Shoe h
+ ave been located\, allied forces must ensure their safe extraction from 
+ the area of operations.\n\nMission Objectives\n\n* Locate the hostages u
+ sing GPS locator data.\n* Establish air superiority over the ar\n\nView 
+ event in Discord: https://discord.com/events/1518410019249459236/1580618
+ 789568119045
+URL:https://discord.com/events/1518410019249459236/1580618789568119045
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

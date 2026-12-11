@@ -4,15 +4,6 @@
   "channelId": "1519103863758520471",
   "items": [
     {
-      "id": "discord-1565772611718357234",
-      "title": "__**Org News**__",
-      "body": "#channel\n# 🥊 **Fight Night: How It Works**\nFight Night just got a serious upgrade. The bot now tracks every aUEC that moves through the night: buy-ins, bets, winnings, all of it. No more scribbled notes and \"wait, who owed who?\" At the end, you get one payout for everything you won.\n** Want to fight?**\nClick **Join** on the fight card, then pay your buy-in to the Treasurer. You have to sign up through the bot, even if you're standing right next to the Treasurer with cash in hand. If it's not in the bot, it doesn't count.\nOnce the Treasurer confirms your payment, your ⏳ turns into a ✅ and you're in.\n** Want to bet?**\nThis is where it gets fun. Anyone in the server can get in on the action, an",
-      "publishedAt": "2026-10-30T17:01:21.282000Z",
-      "discordUrl": "https://discord.com/channels/1518410019249459236/1519103863758520471/1565772611718357234",
-      "imageUrl": "https://bobbybull2.github.io/SDAS-SC-Calendar/org-news/images/1565772611718357234.webp",
-      "imageAlt": "Artwork shared with this SDAS announcement"
-    },
-    {
       "id": "discord-1565774664817705084",
       "title": "The fights will be in Bobby’s large hangar, checkmate",
       "body": "The fights will be in Bobby’s large hangar, checkmate",
@@ -88,6 +79,13 @@
       "discordUrl": "https://discord.com/channels/1518410019249459236/1519103863758520471/1580363013318381748",
       "imageUrl": "https://bobbybull2.github.io/SDAS-SC-Calendar/org-news/images/1580363013318381748.webp",
       "imageAlt": "Artwork shared with this SDAS announcement"
+    },
+    {
+      "id": "discord-1580953795850936321",
+      "title": "*__Event Postponement__**",
+      "body": "This is not an announcement I wanted to make, but unfortunately, due to an unforeseen family emergency and a lack of available participants, we have made the difficult decision to postpone the upcoming event.\nWe want this event to be an enjoyable and memorable experience for everyone involved, and unfortunately, we simply don’t have the numbers needed to deliver the experience we had planned.\nWe explored every possible option to salvage the event, including reaching out to other Orgs to fill the OPFOR role. However, between the upcoming holidays and the anticipation of 5.0, many organizations are limiting their scheduled activities.\nWe will be revisiting this event after the holidays, when w",
+      "publishedAt": "2026-12-11T14:25:57.632000Z",
+      "discordUrl": "https://discord.com/channels/1518410019249459236/1519103863758520471/1580953795850936321"
     }
   ]
 }

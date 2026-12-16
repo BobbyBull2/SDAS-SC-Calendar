@@ -187,19 +187,6 @@ DESCRIPTION:ANNUAL — Luminalia is canonically celebrated December 22\; CI
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:pipeline-luminalia@sdas-star-citizen
-DTSTAMP:20261005T180000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:[CIG] Luminalia
-DESCRIPTION:CIG/PIPELINE dated announcement\\nSource: https://robertsspac
- eindustries.com/spectrum/community/SC/forum/3/thread/luminalia-2956-spir
- it-of-tsikti-efanga-screenshot-
-URL:https://robertsspaceindustries.com/spectrum/community/SC/forum/3/thre
- ad/luminalia-2956-spirit-of-tsikti-efanga-screenshot-
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:discord-1544483191786578031-0@sdas-star-citizen
 DTSTAMP:20261005T180000Z
 DTSTART:20261218T000000Z

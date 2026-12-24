@@ -4,24 +4,6 @@
   "channelId": "1519103863758520471",
   "items": [
     {
-      "id": "discord-1575602408032313347",
-      "title": "🦃 **__Happy Thanksgiving, Dudes!__**",
-      "body": "From all of us at Some Dudes and a Spaceship, we want to wish everyone a Happy Thanksgiving!\nEnjoy some good food, crack open a cold one, and spend some time with family and friends. For those spending their holiday in the Verse, may your servers be stable, your ships stay intact, and your cargo actually make it to its destination.\nThanks for being part of SDAS and making this community a damn good place to hang out.\nEat well, drink responsibly, and fly dangerously. 🍻\nFrom SDAS Leadership. everyone",
-      "publishedAt": "2026-11-26T20:01:27.352000Z",
-      "discordUrl": "https://discord.com/channels/1518410019249459236/1519103863758520471/1575602408032313347",
-      "imageUrl": "https://bobbybull2.github.io/SDAS-SC-Calendar/org-news/images/1575602408032313347.webp",
-      "imageAlt": "Artwork shared with this SDAS announcement"
-    },
-    {
-      "id": "discord-1577717354870079539",
-      "title": "__**Discord Update**__",
-      "body": "Today, we will be restructuring portions of the SDAS Discord to improve its organization and overall functionality.\nDuring this process, expect some temporary disruptions, including channels disappearing, being relocated, or becoming temporarily inaccessible.\nDon't be alarmed if things start moving around.\nWe appreciate your patience and will provide an update once the restructuring is complete.\nSome Dudes and a Spaceship\n*Star Citizen, better with company.*\neveryone",
-      "publishedAt": "2026-12-02T16:05:29.972000Z",
-      "discordUrl": "https://discord.com/channels/1518410019249459236/1519103863758520471/1577717354870079539",
-      "imageUrl": "https://bobbybull2.github.io/SDAS-SC-Calendar/org-news/images/1577717354870079539.webp",
-      "imageAlt": "Artwork shared with this SDAS announcement"
-    },
-    {
       "id": "discord-1577762901916254278",
       "title": "**__Discord Update__**",
       "body": "The maintenance crew has finished restructuring the SDAS Discord! There may still be a few overlooked details, permission issues, or minor inconveniences that will be addressed as they are identified. If you notice something that doesn't seem right, please bring it to our attention.\n** What's Changed?**\n🔹 **RSI Account Verification**\nMoving forward, anyone joining the Discord will be required to verify their RSI account with us. All current members of the discord have been grandfathered in.\n🔹 **Rank-Locked Channels**\nCertain portions of the Discord are now restricted based on organizational rank to improve Org security and protect our members.\n🔹 **Public and Org-Only Channels**\nWe still enco",
@@ -89,6 +71,22 @@
       "publishedAt": "2026-12-22T22:34:11.058000Z",
       "discordUrl": "https://discord.com/channels/1518410019249459236/1519103863758520471/1585062927906373784",
       "imageUrl": "https://bobbybull2.github.io/SDAS-SC-Calendar/org-news/images/1585062927906373784.webp",
+      "imageAlt": "Artwork shared with this SDAS announcement"
+    },
+    {
+      "id": "discord-1585756038844649512",
+      "title": "🎄** A Little Christmas Surprise from SDAS!** 🎅",
+      "body": "'Twas the night before Christmas, and all through the 'verse, some Dudes were about to make things significantly worse.\nJust in time for Christmas, we've got a brand-new **17-page SDAS Christmas Special** for you guys to enjoy!\n🎁 **Some Dudes As Santaclaus**\n*Saint Nick checked his naughty list. Then started crossing off names.*\nKnowing this group, I'm a little concerned about how many of us made that list. 😂\nA huge shoutout to **The Marvelous Mr Mistoffelees** for putting this together and giving us all a little extra entertainment for the holidays.\nGrab a drink, kick back, and enjoy a little Christmas chaos, SDAS style.\n📖 **[Click here to read the Christmas Special!](https://sdas.space/com",
+      "publishedAt": "2026-12-24T20:28:21.583000Z",
+      "discordUrl": "https://discord.com/channels/1518410019249459236/1519103863758520471/1585756038844649512"
+    },
+    {
+      "id": "discord-1585756162412904580",
+      "title": "SDAS artwork",
+      "body": "Artwork shared in #org-news.",
+      "publishedAt": "2026-12-24T20:28:51.044000Z",
+      "discordUrl": "https://discord.com/channels/1518410019249459236/1519103863758520471/1585756162412904580",
+      "imageUrl": "https://bobbybull2.github.io/SDAS-SC-Calendar/org-news/images/1585756162412904580.webp",
       "imageAlt": "Artwork shared with this SDAS announcement"
     }
   ]

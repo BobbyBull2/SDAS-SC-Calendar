@@ -4,15 +4,6 @@
   "channelId": "1519103863758520471",
   "items": [
     {
-      "id": "discord-1577762901916254278",
-      "title": "**__Discord Update__**",
-      "body": "The maintenance crew has finished restructuring the SDAS Discord! There may still be a few overlooked details, permission issues, or minor inconveniences that will be addressed as they are identified. If you notice something that doesn't seem right, please bring it to our attention.\n** What's Changed?**\n🔹 **RSI Account Verification**\nMoving forward, anyone joining the Discord will be required to verify their RSI account with us. All current members of the discord have been grandfathered in.\n🔹 **Rank-Locked Channels**\nCertain portions of the Discord are now restricted based on organizational rank to improve Org security and protect our members.\n🔹 **Public and Org-Only Channels**\nWe still enco",
-      "publishedAt": "2026-12-02T19:06:29.234000Z",
-      "discordUrl": "https://discord.com/channels/1518410019249459236/1519103863758520471/1577762901916254278",
-      "imageUrl": "https://bobbybull2.github.io/SDAS-SC-Calendar/org-news/images/1577762901916254278.webp",
-      "imageAlt": "Artwork shared with this SDAS announcement"
-    },
-    {
       "id": "discord-1580363013318381748",
       "title": "⚠️ **INTERCEPTED TRANSMISSION** ⚠️",
       "body": "TO: SDAS & THE TUGONAUTS\nFROM: UNKNOWN\nPRIORITY: CRITICAL\nSTATUS: COMMUNICATION NETWORK COMPROMISED\nBy now, you’ve probably noticed that your leaders are missing.\nIf you’re reading this, you’ve also realized that your Discord has been compromised. Your communication network has been breached, and we have taken control of your transmission systems. The message currently being displayed throughout your headquarters is no accident.\nFox and Shoe are in our custody. Both are alive, although their continued survival depends entirely on your cooperation.\nWe demand ~~20,000,000 aUEC~~ (Raised to 4,000,000,000 aUEC thanks to Vost) in exchange for their release. You have until Saturday to comply. Paym",
@@ -87,6 +78,15 @@
       "publishedAt": "2026-12-24T20:28:51.044000Z",
       "discordUrl": "https://discord.com/channels/1518410019249459236/1519103863758520471/1585756162412904580",
       "imageUrl": "https://bobbybull2.github.io/SDAS-SC-Calendar/org-news/images/1585756162412904580.webp",
+      "imageAlt": "Artwork shared with this SDAS announcement"
+    },
+    {
+      "id": "discord-1586031985124573245",
+      "title": "🎄🎁 DUDEMAS GIVEAWAY WINNER! 🎁🎄",
+      "body": "Apparently, at least one of you managed to stay off the naughty list this year!\nCongratulations to [member]  for winning our Dudemas Giveaway and taking home a brand-new Gatac Hyūn!\nWith both mining and salvage capabilities, you’ll be able to make some money mining rocks and salvage whatever’s left of our ships after the next org event.\nA big shoutout to @existent  for generously donating the ship and making this giveaway possible. Absolute legend! <a:Cheers:750302311607173171>\nThank you to everyone who participated, and enjoy the new ship, CavBear!⁠\nWe’ll be taking bets on how long it takes before his first insurance claim.\nMerry Christmas and Happy Dudemas, Dudes! 🎅<a:Cheers:75030231160717",
+      "publishedAt": "2026-12-25T14:44:52.303000Z",
+      "discordUrl": "https://discord.com/channels/1518410019249459236/1519103863758520471/1586031985124573245",
+      "imageUrl": "https://bobbybull2.github.io/SDAS-SC-Calendar/org-news/images/1586031985124573245.webp",
       "imageAlt": "Artwork shared with this SDAS announcement"
     }
   ]
